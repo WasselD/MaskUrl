@@ -46,8 +46,28 @@ The Developer Is Not Responsible For Any Misuse Or Damage Caused By This Tool.
 
 git clone https://github.com/WasselD/MaskUrl.git
 
-- cd maskurl
-- python maskurl.py
+cd maskurl
+
+# (Recommended) create virtual environment
+
+python3 -m venv venv
+
+# activate virtual environment
+# Linux / macOS
+
+source venv/bin/activate
+
+# Windows
+
+venv\Scripts\activate
+
+# install dependencies
+
+pip install -r requirements.txt
+
+# run the tool
+
+python maskurl.py
 
 
 
